@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "dish_name": "Grilled Chicken Bowl",
+    "category": "Main Dish",
+    "price": 12.5,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 2,
+    "dish_name": "Mediterranean Salad",
+    "category": "Salad",
+    "price": 8.9,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 3,
+    "dish_name": "Classic Beef Burger",
+    "category": "Fast Food",
+    "price": 10.0,
+    "status": "Sold Out",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 4,
+    "dish_name": "Pasta Carbonara",
+    "category": "Italian",
+    "price": 14.2,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1612874742237-6526221588e3?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 5,
+    "dish_name": "Salmon Sushi Platter",
+    "category": "Asian",
+    "price": 25.0,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 6,
+    "dish_name": "Spicy Vegetable Stir Fry",
+    "category": "Vegan",
+    "price": 11.0,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1512132411229-c30391241dd8?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 7,
+    "dish_name": "Margarita Thin Crust Pizza",
+    "category": "Pizza",
+    "price": 13.5,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 8,
+    "dish_name": "Chocolate Lava Cake",
+    "category": "Dessert",
+    "price": 6.5,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1586985289906-406988974504?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 9,
+    "dish_name": "Garlic Butter Shrimp",
+    "category": "Seafood",
+    "price": 18.0,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 10,
+    "dish_name": "Crispy Chicken Tacos",
+    "category": "Mexican",
+    "price": 9.5,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 11,
+    "dish_name": "Red Lentil Soup",
+    "category": "Soup",
+    "price": 5.9,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 12,
+    "dish_name": "Premium Ribeye Steak",
+    "category": "Main Dish",
+    "price": 28.0,
+    "status": "Sold Out",
+    "image": "https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 13,
+    "dish_name": "Greek Yogurt Bowl",
+    "category": "Breakfast",
+    "price": 7.2,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1494597706938-de2cd7341979?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 14,
+    "dish_name": "Falafel Pita Wrap",
+    "category": "Vegan",
+    "price": 8.5,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1598511726613-f726715f33f9?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 15,
+    "dish_name": "Honey BBQ Pork Ribs",
+    "category": "Main Dish",
+    "price": 22.0,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 16,
+    "dish_name": "Traditional Pad Thai",
+    "category": "Asian",
+    "price": 12.8,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1559314809-0d155014e29e?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 17,
+    "dish_name": "Classic Caesar Salad",
+    "category": "Salad",
+    "price": 9.0,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 18,
+    "dish_name": "Vanilla Bean Ice Cream",
+    "category": "Dessert",
+    "price": 5.5,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 19,
+    "dish_name": "Golden Fish and Chips",
+    "category": "Seafood",
+    "price": 15.0,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1581412039912-32a76f235c3c?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    "id": 20,
+    "dish_name": "Double Club Sandwich",
+    "category": "Fast Food",
+    "price": 10.5,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1592415499556-74fcb9f18667?q=80&w=400&auto=format&fit=crop"
+  }
+]

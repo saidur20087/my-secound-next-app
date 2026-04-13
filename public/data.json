@@ -158,5 +158,13 @@
     "price": 10.5,
     "status": "Available",
     "image": "https://images.unsplash.com/photo-1592415499556-74fcb9f18667?q=80&w=400&auto=format&fit=crop"
+  }, 
+   {
+    "id": 18,
+    "dish_name": "Vanilla Bean Ice Cream",
+    "category": "Dessert",
+    "price": 5.5,
+    "status": "Available",
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?q=80&w=400&auto=format&fit=crop"
   }
 ]

@@ -29,10 +29,10 @@ const Navbar = () => {
       </li>
       <li>
         <Link
-          href="/header"
-          className={pathname === "/header" ? activeStyle : normalStyle}
+          href="/blogs"
+          className={pathname === "/blogs" ? activeStyle : normalStyle}
         >
-          Header
+          Blogs
         </Link>
       </li>
       <li>
@@ -43,16 +43,7 @@ const Navbar = () => {
           Posts
         </Link>
       </li>
-      <li>
-        <Link href="/foods?category=Salad" className={normalStyle}>
-          Salads
-        </Link>
-      </li>
-      <li>
-        <Link href="/foods?category=Pizza" className={normalStyle}>
-          Pizza
-        </Link>
-      </li>
+      
     </>
   );
 

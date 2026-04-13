@@ -9,7 +9,7 @@ export default function Home() {
     <div >
       <main className="">
      
-    <Navbar />
+    
         
       </main>
     </div>

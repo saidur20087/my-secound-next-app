@@ -87,7 +87,7 @@ const Navbar = () => {
           FOODIEZ
         </Link>
       </div>
-      <div className="navbar-center hidden lg:flex">
+      <div className="navbar-center md:hidden lg:flex">
         <ul className="menu menu-horizontal px-1 gap-6">{links}</ul>
       </div>
       <div className="navbar-end">

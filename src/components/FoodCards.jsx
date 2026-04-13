@@ -1,10 +1,10 @@
-const FoodCards = ({ food }) => { // এখানে নাম দিন 'food'
+const FoodCards = ({ food }) => {
   return (
     <div>
       <div className="card bg-base-100 w-96 shadow-sm border">
         <figure>
           <img
-            src={food?.image} // এখানে 'food' ব্যবহার করুন
+            src={food?.image} 
             alt={food?.dish_name}
             className="h-48 w-full object-cover"
           />
